@@ -1,0 +1,70 @@
+MACHINE FANUC
+
+EVENT CS_FANUC_FORMAT_CIRCLE
+{
+   UI_LABEL "FANUC Формат вывода круговой интерполяции"
+   CATEGORY MILL DRILL
+   PARAM format_ij
+   {
+      TYPE b
+      DEFVAL "TRUE"
+      UI_LABEL "Вывести круговую интерполяцию в ij"
+   }
+}
+
+
+EVENT MILL_VERT_4X_disable_fourth_axis
+{
+   UI_LABEL "MILL 4X Отключение четвертой оси"
+   CATEGORY MILL DRILL
+   PARAM command_status
+   {
+      TYPE o
+      DEFVAL "Active"
+      OPTIONS "Active","Inactive","User Defined"
+      UI_LABEL "Status"
+   }
+}
+
+
+EVENT MILL_VERT_4X_OTVODY
+{
+   UI_LABEL "MILL 4X Отключение отводов безопасности"
+   CATEGORY MILL DRILL
+   PARAM command_status
+   {
+      TYPE o
+      DEFVAL "Active"
+      OPTIONS "Active","Inactive","User Defined"
+      UI_LABEL "Status"
+   }
+   PARAM otvody_bezopasnosti
+   {
+      TYPE o
+      DEFVAL "0: отключить"
+      OPTIONS "0: отключить","1: включить"
+      UI_LABEL "Отводы безопасности"
+   }
+}
+
+
+EVENT VMC855_2SE_Rotating_support
+{
+   UI_LABEL "IDP_VMC855_2SE (ISV) Перемещение задней опоры"
+   CATEGORY MILL DRILL
+   PARAM command_status
+   {
+      TYPE o
+      DEFVAL "Active"
+      OPTIONS "Active","Inactive"
+      UI_LABEL "Status"
+   }
+   PARAM position_rotating_support
+   {
+      TYPE d
+      DEFVAL "560"
+      UI_LABEL "Переместить заднюю опору на"
+   }
+}
+
+
